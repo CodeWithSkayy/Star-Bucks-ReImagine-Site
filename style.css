@@ -1,0 +1,323 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* makes width calculations easier */
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+}
+
+body {
+    overflow-x: hidden;
+    /* hide horizontal scroll */
+    background-color: #6F4E37;
+}
+
+
+.nav {
+    background-color: rgb(255, 255, 255);
+    height: 85px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+/* Logo */
+.starbuckslogo img {
+    height: 55px;
+    width: 55px;
+    align-items: center;
+}
+
+/* Menu */
+.menubar ul {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+}
+.menubar a{
+    text-decoration: none;
+    
+}
+.menubar a:hover {
+    color: #00704A; /* Starbucks green */
+    text-decoration: underline;
+}
+.menubar li {
+    font-size: 0.85rem;
+    color: black;
+    margin-right: 8rem;
+}
+
+.menubar li:hover {
+    color: #00704A;
+}
+
+/* Sign buttons */
+.sign {
+    display: flex;
+    gap: 10px;
+}
+
+.sign button {
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid #000;
+    background-color: rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+.sign button:hover {
+    background-color: #cec8c871;
+    color: rgb(14, 1, 1);
+}
+
+.sign .JoinNow {
+    background-color: rgb(20, 19, 19);
+    color: rgb(243, 243, 243);
+}
+
+.greenstrip {
+    background: #31452e;
+    overflow: hidden;
+    white-space: nowrap;
+    /*border-top: 2px solid #000;
+    border-bottom: 2px solid #000;*/
+    height: 60px;
+    display: flex;
+}
+
+.ticker-content {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll 15s linear infinite;
+    font-weight: bold;
+    font-size: 18px;
+    color: white;
+    margin-top: 20px;
+    justify-content: space-evenly;
+}
+
+span {
+    margin: 0px 9rem;
+}
+
+/* Animation */
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+.videobg {
+    position: relative;
+    /* allows absolute positioning inside */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.videobg video {
+    max-width: 100%;
+    margin-top: 3rem;
+
+}
+
+
+
+.startorder {
+    position: absolute;
+    /* place it over the video */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    bottom: 20px;
+    /* adjust button position */
+    /* you can also use: top, left, right */
+}
+
+.startorder button {
+    height: 40px;
+    width: 150px;
+    border-color: white;
+    border-radius: 30px;
+    color: white;
+    font-size: 1.1rem;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.startorder button:hover {
+    background-color: #31452e;
+}
+
+.coffeestrip {
+    background-color: #4B3621;
+    height: 100%;
+    width: 100%;
+
+}
+
+
+.product-section {
+    display: flex;
+    align-items: center;
+    /* vertical center */
+    gap: 2rem;
+    /* space between image and content */
+    margin: 3rem 5%;
+    /* spacing between sections and page edges */
+    flex-wrap: wrap;
+    /* responsive wrapping */
+}
+
+.product-image img {
+    width: 300px;
+    /* fixed or responsive */
+    height: auto;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.product-content {
+    flex: 1;
+    /* take remaining space */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* vertical center content next to image */
+}
+
+.product-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.product-content p {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.product-content button {
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    background-color: #00704A;
+    /* Starbucks green */
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.carousel-item img {
+    width: 440px;   /* smaller size for better readability */
+    height: auto;
+    border-radius: 10px; /* slightly smaller rounding */
+    object-fit: cover;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+}
+.carousel-container {
+    display: flex;
+    gap: 1rem; /* smaller gap between images */
+    width: max-content; /* keep for horizontal scroll */
+   
+}
+
+.lastpara {
+    display: flex;
+    /* enable flexbox */
+    justify-content: center;
+    /* center horizontally */
+    align-items: center;
+    /* center vertically */
+    background-color: white;
+    width: 100%;
+    padding: 2rem;
+    /* add spacing */
+    text-align: center;
+    /* center text inside */
+}
+
+.lastpara p {
+    max-width: 900px;
+    /* keeps text readable */
+    font-size: 0.85rem;
+    /* better size */
+    line-height: 1.5;
+    /* spacing */
+    color: #333;
+}
+
+/* FOOTER */
+
+.footer1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px;
+    background-color: #ffffff;
+}
+
+.footer1 ul {
+    list-style: none;
+}
+
+.footer1 ul .title {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: black;
+}
+
+.footer1 a {
+    display: block;
+    color: #666;
+    margin: 20px 0;
+    text-decoration: none;
+}
+
+.footer1 a:hover {
+    color: #00704A; /* Starbucks green */
+}
+
+
+/*footer2*/
+.footer2 {
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px;
+    background-color: #ffffff;
+}
+
+.footer2 a {
+    display: block;
+    color: #2b2a2a;
+    margin: 10px 0;
+    text-decoration: none;
+}
+.footer2 a:hover {
+    color: #00704A; /* Starbucks green */
+    text-decoration: underline;
+}
+
+.footer2 p{
+    margin-top: 20px;
+    font-size: x-small;
+}
+
+.icons{
+    display: flex;
+    gap: 40px;
+    font-size: 25px
+}
+
